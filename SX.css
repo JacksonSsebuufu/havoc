@@ -1,0 +1,50 @@
+*{
+    background: radial-gradient(yellow,red);
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.5;
+}
+
+section{
+    width: 100%;
+    display: flex;
+
+}
+
+.left, .right{
+    width: 50%;
+
+}
+  img{
+    width: 100%;
+  }
+  .right{
+    text-align: center;
+    padding: 80px;
+    padding-top: 100px;
+  }
+  h1{
+    font-size: 40px;
+    padding-bottom: 10px;
+
+  }
+
+  p{
+    padding-bottom: 15px;
+  }
+
+  input, button{
+    padding: 10px;
+    padding-bottom: 10px;
+    width: 100px;
+      margin-bottom: 10px;
+      border: 1px solid gold
+      align
+  
+
+  }
+  button{
+    width: auto;
+    float: center;
+  }
